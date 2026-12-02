@@ -54,6 +54,11 @@ td{padding:10px 8px 10px 0; border-bottom:1px solid var(--line); vertical-align:
 td:first-child{white-space:nowrap; color:var(--muted); width:62px}
 td:last-child{white-space:nowrap; color:var(--muted); text-align:right; width:88px}
 a{color:var(--accent)}
+.dl{margin-top:20px; display:flex; flex-wrap:wrap; gap:9px}
+.btn{display:inline-block; padding:8px 15px; border:1px solid var(--line);
+     border-radius:7px; font-size:14px; color:var(--fg); text-decoration:none;
+     background:var(--card); transition:border-color .15s, color .15s}
+.btn:hover{border-color:var(--accent); color:var(--accent)}
 footer{padding:36px 0 64px; font-size:13px; color:var(--muted)}
 @media (max-width:560px){
   header{padding:48px 0 32px} h1{font-size:25px}
@@ -72,6 +77,10 @@ footer{padding:36px 0 64px; font-size:13px; color:var(--muted)}
     <a href="mailto:fuu7kp@kyonggi.ac.kr">fuu7kp@kyonggi.ac.kr</a> ·
     <a href="https://orcid.org/0009-0008-5412-382X">ORCID</a> ·
     <a href="https://github.com/tagay978">GitHub</a>
+  </div>
+  <div class="dl">
+    <a class="btn" href="resume.pdf">이력서 PDF</a>
+    <a class="btn" href="portfolio.pdf">포트폴리오 PDF</a>
   </div>
 </header>
 
